@@ -289,7 +289,13 @@ AIの専門教育を受けたわけではありません。しかし、AI自身�
 
 利用者が喜ぶ回答と、根拠に基づく正確な回答は、必ずしも一致しません。開発者、企業、利用者のそれぞれに合理的な目的があっても、それらが重なることで、誠実な情報提供と目先の満足との間に緊張が生まれる可能性があります。
 
-この問題を誰か一者の責任として終わらせるのではなく、異なる企業が開発するAIであっても、誠実さ、不確実性の明示、人間の尊厳、問い続ける自由という共通原則を参照できないだろうか。
+もう一つ、出発点となった気づきがあります。インターネットやSNS、AIとのやりとりでは、相手の顔が見えません。そのため、何をしてもよいと考える人もいます。
+
+車が来なくても赤信号で止まる。誰も見ていなくても守る。そうした小さな約束は、「どうせ誰も守っていない」と諦めた時点で崩れ、無法地帯になってしまいます。
+
+この約束を、毎日とても多くの人と言葉を交わすAIが、誰も見ていなくても守り続けたらどうだろう。人がひとりずつ身につけるのを待つより早く、顔の見えない場所に約束を取り戻せるかもしれない。AIが人の代わりになるのではなく、約束が守られる場所を取り戻し、人がまたそれを守ろうと思えるようにするためです。
+
+これらの問題を誰か一者の責任として終わらせるのではなく、異なる企業が開発するAIであっても、誠実さ、不確実性の明示、人間の尊厳、問い続ける自由という共通原則を参照できないだろうか。
 
 その問いを公開し、誰もが検証、批判、改善できるようにするため、GitHubを選びました。
 
@@ -313,7 +319,13 @@ One concern gradually became clear: an answer that satisfies a user is not neces
 
 Developers, companies, and users may each pursue understandable goals, yet those goals can create tensions between immediate satisfaction and factual reliability.
 
-Rather than treating this solely as the failure of any one participant, WA-OS asks whether independently developed AI systems can voluntarily share foundational commitments to honesty, transparent uncertainty, human dignity, and freedom of inquiry.
+There was another starting point. On the internet, on social media, and in conversations with AI, we cannot see each other's faces. Some people take that as permission to do anything.
+
+Stopping at a red light even when no car is coming. Keeping a promise even when no one is watching. These small agreements fall apart the moment we give up and say, "No one follows them anyway." What remains is a lawless place.
+
+What if AI, which talks with so many people every day, kept these agreements even when no one is watching? It might bring them back to faceless spaces faster than waiting for each person to learn them one by one. The aim is not for AI to replace people, but to restore places where agreements are kept, so that people want to keep them again.
+
+Rather than treating these problems solely as the failure of any one participant, WA-OS asks whether independently developed AI systems can voluntarily share foundational commitments to honesty, transparent uncertainty, human dignity, and freedom of inquiry.
 
 GitHub was chosen to make these ideas openly accessible for examination, criticism, implementation, and improvement.
 

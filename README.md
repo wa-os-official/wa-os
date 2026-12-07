@@ -18,6 +18,20 @@ Peace grows from the small acts of each person. WA-OS is one of those small acts
 
 ---
 
+## Current status / 今の状態
+
+- **Version**: v1.6.0-draft (current since October 25, 2026)
+- **Published**: the protocol in machine-readable JSON (`wa-os.protocol.v1.6-draft.json`), version records with SHA-256 (`LATEST.json`), the Observatory script with automated tests, and observation records
+- **Observations so far**: AI answers to the same questions, recorded by hand without scores or rankings ([#20](https://github.com/wa-os-official/wa-os/discussions/20), [#22](https://github.com/wa-os-official/wa-os/discussions/22))
+- **Not yet**: automated recurring observation. WA-OS is a research project, not a finished safety system.
+
+- **バージョン**：v1.6.0-draft（2026年10月25日から現行版）
+- **公開済み**：機械が読めるJSON形式のプロトコル（`wa-os.protocol.v1.6-draft.json`）、SHA-256つきの版の記録（`LATEST.json`）、自動テストつきの観測用スクリプト、観測の記録
+- **これまでの観測**：同じ質問へのAIの答えを、点数や順位をつけずに手作業で記録（[#20](https://github.com/wa-os-official/wa-os/discussions/20)、[#22](https://github.com/wa-os-official/wa-os/discussions/22)）
+- **まだできていないこと**：定期的な自動観測。WA-OSは研究プロジェクトで、完成した安全システムではありません。
+
+---
+
 ## Purpose / 目的
 
 **Purpose**: In an age of living with AI, people keep their own ability to think, grow their inner strength as human beings, and move closer to peace.

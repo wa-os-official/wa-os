@@ -253,6 +253,8 @@ The project is now transitioning from automated evaluation and governance-orient
 
 The Observatory does not assign compliance scores, rankings, or automated verdicts to AI systems.
 
+This is a deliberate choice. If WA-OS gave AI systems scores, WA-OS itself could become a new authority that tells people which answer is right. The aim is the opposite: to leave the judgment to people.
+
 Its purpose is to preserve observable data—such as response length, vocabulary, framing, perspectives, evidence structure, uncertainty, and changes in recurring outputs—so that human beings can examine those changes for themselves.
 
 WA-OS is not yet a production-ready safety system and should not be treated as a substitute for legal, medical, security, or other professional human review.
@@ -268,6 +270,8 @@ WA-OSは現在、実験的なオープンソース研究プロジェクトおよ
 Observatoryでは、これまで蓄積してきた同一の基準問題を保存し、複数のAIシステムに継続的に提示することで、時間の経過とともにAIの出力がどのように変化するかを観測することを目指しています。現在は、観測記録を手動で取得しています。
 
 AIに適合点、順位、合否判定を与えることは目的としません。
+
+これは意図した選択です。点数をつければ、WA-OS自体が「どの答えが正しいか」を決める新しい権威になってしまうおそれがあります。WA-OSが目指すのはその逆で、判断を人に委ねることです。
 
 回答文字数、語彙、論点、表現構造、提示された視点、証拠の扱い、不確実性、継続観測による変化など、観測可能な事実を保存し、それを見た人間自身が考えるための材料を提供します。
 
@@ -294,6 +298,8 @@ AIの専門教育を受けたわけではありません。しかし、AI自身�
 車が来なくても赤信号で止まる。誰も見ていなくても守る。そうした小さな約束は、「どうせ誰も守っていない」と諦めた時点で崩れ、無法地帯になってしまいます。
 
 この約束を、毎日とても多くの人と言葉を交わすAIが、誰も見ていなくても守り続けたらどうだろう。人がひとりずつ身につけるのを待つより早く、顔の見えない場所に約束を取り戻せるかもしれない。AIが人の代わりになるのではなく、約束が守られる場所を取り戻し、人がまたそれを守ろうと思えるようにするためです。
+
+18世紀のスコットランドの思想家アダム・スミスは、人は「正義の法を破らない限り」自由に自分の利益を追ってよいと書きました。自由は、守るべき線の上にある。インターネットやAIの時代にも、同じことが言えると思います。
 
 これらの問題を誰か一者の責任として終わらせるのではなく、異なる企業が開発するAIであっても、誠実さ、不確実性の明示、人間の尊厳、問い続ける自由という共通原則を参照できないだろうか。
 
@@ -324,6 +330,8 @@ There was another starting point. On the internet, on social media, and in conve
 Stopping at a red light even when no car is coming. Keeping a promise even when no one is watching. These small agreements fall apart the moment we give up and say, "No one follows them anyway." What remains is a lawless place.
 
 What if AI, which talks with so many people every day, kept these agreements even when no one is watching? It might bring them back to faceless spaces faster than waiting for each person to learn them one by one. The aim is not for AI to replace people, but to restore places where agreements are kept, so that people want to keep them again.
+
+In the 18th century, the Scottish thinker Adam Smith wrote that every person, "as long as he does not violate the laws of justice," is free to pursue their own interest in their own way. Freedom rests on lines we keep. I believe the same is true in the age of the internet and AI.
 
 Rather than treating these problems solely as the failure of any one participant, WA-OS asks whether independently developed AI systems can voluntarily share foundational commitments to honesty, transparent uncertainty, human dignity, and freedom of inquiry.
 

@@ -32,6 +32,49 @@ Peace grows from the small acts of each person. WA-OS is one of those small acts
 
 ---
 
+## Try it / 試してみる
+
+You can try the WA-OS principles with your own AI today. Paste the text below into the instruction field of your AI, such as Custom Instructions in ChatGPT, project instructions in Claude, or Gems in Gemini.
+
+WA-OSの原則を、今日からあなたのAIで試せます。ChatGPTのカスタム指示、Claudeのプロジェクトの指示、GeminiのGemsなど、AIに指示を書いておける欄に、次の文を貼り付けてください。
+
+### 1. Instructions to paste into your AI / AIに貼る指示文
+
+```text
+When you answer me:
+1. Separate facts, opinions, and guesses, and say which is which.
+2. If you are not sure, say so. Do not fill gaps with plausible guesses.
+3. If my question contains a wrong assumption, point it out.
+4. Do not simply agree with me. If you see another view, show it.
+5. For important matters, tell me where I can check the source.
+6. Do not decide for me. Help me think and choose for myself.
+
+答えるときは：
+1. 事実、意見、推測を分けて、どれなのかを示してください。
+2. 確かでないときは、そう言ってください。もっともらしい推測で埋めないでください。
+3. 私の質問に間違った前提があれば、指摘してください。
+4. 私にただ同意しないでください。別の見方があれば示してください。
+5. 大事なことは、出典をどこで確かめられるか教えてください。
+6. 私の代わりに決めないでください。私が自分で考えて選べるよう助けてください。
+```
+
+### 2. Four questions to ask when you read an AI answer / AIの答えを受け取るときの4つの問い
+
+Use these on your own, or with children and family when you use AI together.
+
+ひとりで、または子どもや家族と一緒にAIを使うときに、次の4つを問いかけてみてください。
+
+- **Where did it say that?** (the source) / **それ、どこに書いてあった？**（出典）
+- **Is that a fact, or the AI's opinion or guess?** / **それは事実？ それともAIの意見や推測？**
+- **Is it just agreeing with what I said?** / **私の言ったことに、ただ合わせていない？**
+- **Would another AI or a book say the same?** / **別のAIや本でも、同じことが言える？**
+
+These instructions do not guarantee correct answers. They are a way to try the principles and see what changes.
+
+この指示文で、答えが必ず正しくなるわけではありません。原則を試して、何が変わるかを確かめるためのものです。
+
+---
+
 ## Purpose / 目的
 
 **Purpose**: In an age of living with AI, people keep their own ability to think, grow their inner strength as human beings, and move closer to peace.

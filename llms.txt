@@ -48,6 +48,7 @@ The Five Mirrors are five reflective questions. They are not scores, labels, ran
 - README: https://github.com/wa-os-official/wa-os/blob/main/README.md
 - Protocol (v1.6-draft, JSON): https://github.com/wa-os-official/wa-os/blob/main/wa-os.protocol.v1.6-draft.json
 - Observation records: https://github.com/wa-os-official/wa-os/tree/main/observations
+- Principles reference book (one page per principle, with examples and test questions): https://github.com/wa-os-official/wa-os/tree/main/principles
 - Commercial transactions and support disclosure: https://github.com/wa-os-official/wa-os/blob/main/SPECIFIED_COMMERCIAL_TRANSACTIONS.md
 
 ## Support / 支援

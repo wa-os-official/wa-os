@@ -115,7 +115,11 @@ Use these on your own, or with children and family when you use AI together.
 
 These instructions do not guarantee correct answers. They are a way to try the principles and see what changes.
 
+For each principle in more depth, with examples and questions to check AI behavior, see the [principles reference book](principles/README.md).
+
 この指示文で、答えが必ず正しくなるわけではありません。原則を試して、何が変わるかを確かめるためのものです。
+
+原則ごとの詳しい説明、例、AIの振る舞いを確かめる質問は、[原則の参考書](principles/README.md)にあります。
 
 ---
 
